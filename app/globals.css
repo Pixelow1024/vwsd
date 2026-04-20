@@ -1,0 +1,17 @@
+@font-face {
+  font-family: 'VW Head';
+  src: url('/fonts/VWHead-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'VW Head';
+  src: url('/fonts/VWHead-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'VW Head', system-ui, -apple-system, sans-serif; background: #f0ede8; color: #001e50; }
